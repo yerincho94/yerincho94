@@ -8,7 +8,7 @@
 
 <div align="center">
 
-# Hi there, I'm Yerin, a Backend Developer (This is just a practice account.) 👋
+# Hi there, I'm Yerin, a Backend Developer <br> (This is just a practice account.) 👋
 
 <br>
 
@@ -21,9 +21,6 @@
 <p>
   <a href="mailto:your-email@example.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://velog.io/@your_velog_id" target="_blank">
-    <img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=Vimeo&logoColor=white" alt="Velog"/>
   </a>
   <a href="https://your_blog_url.tistory.com" target="_blank">
     <img src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=Tistory&logoColor=white" alt="Tistory"/>
