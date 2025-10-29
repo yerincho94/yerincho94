@@ -8,7 +8,7 @@
 
 <div align="center">
 
-# Hi there, I'm Yerin, a Backend Developer <br> (This is just a practice account.) 👋
+# Hi there, I'm Yerin, a Backend Developer 👋
 
 <br>
 
